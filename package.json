@@ -76,5 +76,8 @@
         "node_modules"
       ]
     }
+  },
+  "optionalDependencies": {
+    "jsbarcode": "github:honoru88/JsBarcode#630a0444b40e77777469017b7ccb71f6eb993a58"
   }
 }
